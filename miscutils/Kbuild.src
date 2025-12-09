@@ -7,3 +7,4 @@
 lib-y:=
 
 INSERT
+lib-$(CONFIG_SYSREPORT) += sysreport.o

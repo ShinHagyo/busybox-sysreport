@@ -5,6 +5,11 @@
 
 menu "Miscellaneous Utilities"
 
-INSERT
+
+config SYSREPORT
+bool "sysreport"
+default y
+help
+  System Reporting Tool v3.0 for Project.
 
 endmenu
